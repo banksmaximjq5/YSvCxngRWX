@@ -1,0 +1,17 @@
+```python
+import random
+
+questions = ["What is the capital of France?",
+             "How many continents are there in the world?",
+             "Who wrote the novel 'Pride and Prejudice'?",
+             "What is the largest mammal in the world?",
+             "What is the chemical symbol for gold?",
+             "Who painted the Mona Lisa?",
+             "What is the powerhouse of the cell?",
+             "Who is the current President of the United States?",
+             "What is the boiling point of water in Celsius?",
+             "Which planet is known as the Red Planet?"]
+
+random_question = random.choice(questions)
+print("Random question: " + random_question)
+```
